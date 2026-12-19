@@ -1,2 +1,10 @@
 # Stage-1-pascal-programs
-My stage 1 pascal programs from Diploma in Programming 
+Stage 1 - Pascal Programs
+
+My pascal practice programs from my Diploma in Programming.
+
+Programs:
+- Hello World - My first program
+
+How to Run
+Paste the code in OnlineGDB and tap Run
